@@ -35,3 +35,13 @@ The assistant helps people apply for a pension and check their application statu
 `Python` `FastMCP` `PostgreSQL` `Docker` · Private repository
 
 <br clear="right">
+
+## Technical skills
+
+<img src="./assets/skill-agents.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;**AI agents** &nbsp;·&nbsp; LangGraph · MCP · Tool calling
+
+<img src="./assets/skill-genai.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;**Generative AI** &nbsp;·&nbsp; LangChain · RAG · Qdrant · RAGAS
+
+<img src="./assets/skill-ml.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;**Machine learning** &nbsp;·&nbsp; scikit-learn · pandas · NumPy
+
+<img src="./assets/skill-backend.svg" width="24" height="24" align="absmiddle" alt=""> &nbsp;**Backend** &nbsp;·&nbsp; Python · FastAPI · PostgreSQL · Docker
