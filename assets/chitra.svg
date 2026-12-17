@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" width="360" height="180">
+<defs>
+<linearGradient id="bg" x2="1" y2=".45"><stop stop-color="#081529"/><stop offset="1" stop-color="#142652"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#479aff" stop-opacity="0"/><stop offset=".4" stop-color="#4ee7ff"/><stop offset="1" stop-color="#938aff"/></linearGradient>
+<pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1" fill="#8ccaff" opacity=".19"/></pattern>
+</defs>
+<style>
+@keyframes drift{to{transform:translateY(-9px)}} @keyframes glow{to{opacity:.32}} @keyframes flow{to{stroke-dashoffset:-180}}
+@media (prefers-reduced-motion:no-preference){
+.lift{animation:drift 3s ease-in-out infinite alternate}
+.pulse{animation:glow 2.4s ease-in-out infinite alternate}
+.trace{animation:flow 5s linear infinite}
+}
+</style>
+<rect width="100%" height="100%" rx="20" fill="url(#bg)"/><rect width="100%" height="100%" rx="20" fill="url(#grid)"/>
+<rect x="58" y="24" width="244" height="132" rx="12" fill="#5166be"/><rect x="66" y="32" width="228" height="116" rx="7" fill="#263b78"/><g class="lift"><circle cx="221" cy="78" r="27" fill="#ffce78"/></g><path d="M66 117l61-58 70 71 63-45 34 28v32H66" fill="#9290ff"/><path d="M66 102l55 28 74-39 99 41v16H66" fill="#4ecbc9"/><circle cx="180" cy="88" r="29" fill="#092342"/><path d="M173 74l22 14-22 14" fill="white"/><rect x="66" y="133" width="228" height="15" rx="0" fill="#092342"/><path d="M80 139h200" fill="none" stroke="#546697" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M80 139h92" fill="none" stroke="#ffce78" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><g class="pulse"><circle cx="172" cy="139" r="6" fill="#ffce78"/></g>
+</svg>

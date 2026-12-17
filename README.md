@@ -1,29 +1,37 @@
-Hi 👋 My name is Balaji Raparti
-===============================
+<img src="./assets/balaji.svg" width="100%" alt="Balaji Raparti — AI Engineer · GenAI Engineer">
 
-Gen AI Developer
-----------------
+I build AI agents that use tools, check evidence and ask for human help when needed. I also build video generation pipelines and apply machine learning to [electricity demand forecasting](https://github.com/balajiraparti/Energy-Demand-Forecasting-and-Footprint-Tracker).
 
-I started by building a strong foundation in Python, backend systems, and core computer science concepts, which shaped my approach to solving real world problems with structured thinking.
+**Open to AI Engineer and GenAI Engineer roles** · Pune, India · [LinkedIn](https://www.linkedin.com/in/balaji-raparti-95752928a) · [Email](mailto:balajiraparti2005@gmail.com)
 
-Currently, I work on agentic AI systems, focusing on LLM integration, RAG pipeline and building scalable, production ready solutions. I enjoy turning ideas into working systems and collaborating on AI and machine learning projects that have practical impact.
+## Selected projects
 
-Going forward, I aim to deepen my expertise in data science, machine learning, and advanced AI architectures, while strengthening my skills in system design and scalable backend development. I am seeking opportunities as an AI ML Engineer or GenAI Developer where I can contribute to real world AI systems and grow in high impact environments.
+<img align="right" width="26%" src="./assets/resolve.svg" alt="Support conversation with a verified reply">
 
-* 🌍  I'm based in Pune,Maharashtra
-* ✉️  You can contact me at [balajiraparti2005@gmail.com](mailto:balajiraparti2005@gmail.com)
-* 🧠  I'm currently learning data science and deep learning fundamentals
-* 👥  I'm looking to collaborate on Multi-Agent Workflow and Agentic AI system
+### [ResolveAI](https://github.com/balajiraparti/ResolveAI-AI-Support-Agent) · Customer support agent
 
-<p align="left">
-<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" alt="C" title="C" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" title="NextJs" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a><a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" alt="Fast API" title="Fast API" width="36" height="36" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" /></a><a href="https://flask.palletsprojects.com/en/3.0.x/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flask-colored-dark.svg" alt="Flask" title="Flask" width="36" height="36" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" /></a><a href="https://huggingface.co/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/huggingface-colored-dark.svg" alt="Hugging Face" title="Hugging Face" width="36" height="36" /></a>
-</p>
+ResolveAI searches past conversations for relevant answers. When the evidence is weak, it routes the case to a human reviewer.
 
-### Socials
+`Python` `LangGraph` `FastAPI` `RAGAS`
 
-<p align="left"> <a href="https://www.github.com/balajiraparti" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.x.com/balajiraparti" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/twitter.svg" width="32" height="32" alt="Twitter" title="Twitter" /> </picture> </a> <a href="https://www.linkedin.com/in/balaji-raparti-95752928a" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
-### Badges
+<br clear="right">
 
-<b>My GitHub Stats</b>
+<img align="right" width="26%" src="./assets/chitra.svg" alt="Animated landscape in a video player">
 
-<a href="http://www.github.com/balajiraparti"><img src="https://github-readme-streak-stats.herokuapp.com/?user=balajiraparti&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+### [ChitraBodh](https://github.com/balajiraparti/ChitraBodh---AI-powered-Video-Generator) · Educational video generator
+
+Enter a topic and this local prototype writes a script, plans scenes and synchronizes illustrations and captions with narration. It exports a vertical MP4.
+
+`TypeScript` `ElevenLabs` `FFmpeg`
+
+<br clear="right">
+
+<img align="right" width="26%" src="./assets/setu.svg" alt="An assistant connecting a person to an application form">
+
+### Sewa Setu · Pension application assistant
+
+The assistant helps people apply for a pension and check their application status. Separate MCP servers give applicants and reviewing officers access to different tools.
+
+`Python` `FastMCP` `PostgreSQL` `Docker` · Private repository
+
+<br clear="right">
