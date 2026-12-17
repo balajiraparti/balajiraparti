@@ -2,7 +2,7 @@
 
 I build AI agents that use tools, check evidence and ask for human help when needed. I also build video generation pipelines and apply machine learning to [electricity demand forecasting](https://github.com/balajiraparti/Energy-Demand-Forecasting-and-Footprint-Tracker).
 
-**Open to AI Engineer and GenAI Engineer roles** · Pune, India · [LinkedIn](https://www.linkedin.com/in/balaji-raparti-95752928a) · [Email](mailto:balajiraparti2005@gmail.com)
+**Open to AI Engineer and GenAI Engineer roles** · Pune, India · [LinkedIn](https://www.linkedin.com/in/balajiraparti) · [Email](mailto:balajiraparti2005@gmail.com)
 
 ## Selected projects
 
