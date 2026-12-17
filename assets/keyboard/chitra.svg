@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="170" viewBox="0 -10 170 170"><defs><linearGradient id="cap" x2="0" y2="1"><stop stop-color="white" stop-opacity=".32"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient></defs>
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes press {
+    0%,4%,22%,100% { transform:translateY(0) }
+    8%,15% { transform:translateY(11px) }
+    19% { transform:translateY(-1px) }
+  }
+  @keyframes lamp {0%,4%,27%,100% {opacity:.18} 8%,19% {opacity:1}}
+  @keyframes signal {0%,6% {stroke-dashoffset:45;opacity:0} 8% {opacity:1} 24%,100% {stroke-dashoffset:-325;opacity:0}}
+  @keyframes dots {0%,6%,15%,100% {transform:translateY(0)} 10% {transform:translateY(-8px)}}
+  @keyframes cue {0%,6%,23%,100% {transform:translateX(0)} 13% {transform:translateX(8px)}}
+  @keyframes latch {0%,5%,24%,100% {transform:translateY(0)} 10%,17% {transform:translateY(9px)}}
+  .key {animation:press 6s ease-in-out infinite}
+  .light,.bar {animation:lamp 6s ease-in-out infinite}
+  .spark {animation:signal 6s linear infinite}
+  .dot {animation:dots 6s ease-in-out infinite}
+  .second {animation-delay:.12s}
+  .third {animation-delay:.24s}
+  .play {animation:cue 6s ease-in-out infinite 2s}
+  .lock {animation:latch 6s ease-in-out infinite 4s}
+  .b {animation-delay:2s}
+  .c {animation-delay:4s}
+}
+</style>
+<rect x="0" y="21" width="170" height="126" rx="18" fill="#97321d"/><rect x="0" y="15" width="170" height="125" rx="18" fill="#d74e26"/><rect x="0" y="3" width="170" height="118" rx="18" fill="#ff8651"/><rect x="3" y="1" width="164" height="114" rx="16" fill="url(#cap)"/><rect x="8" y="7" width="154" height="105" rx="14" fill="#ff8651"/><rect x="8" y="7" width="154" height="105" rx="14" fill="url(#cap)"/><path class="play" d="M64 36Q64 27 72 31L114 54Q120 58 114 62L72 87Q64 91 64 83V36Z" fill="#301e25"/></svg>
